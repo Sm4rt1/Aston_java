@@ -37,7 +37,7 @@ final class ImmutableDate {
 }
 
 
-public class Main {
+public class СмирныхАртём {
     public static void main(String[] args) {
         MutableDate original = new MutableDate(1990);
         ImmutableDate immutable = new ImmutableDate(original);
