@@ -88,5 +88,65 @@
         "publicationYear": 2000
       }
     ]
+  },
+  {
+    "name": "Дмитрий Орлов",
+    "books": [
+      {
+        "title": "Старый маяк",
+        "pages": 180,
+        "publicationYear": 2005
+      },
+      {
+        "title": "Остров туманов",
+        "pages": 270,
+        "publicationYear": 2008
+      },
+      {
+        "title": "Время дождей",
+        "pages": 204,
+        "publicationYear": 2016
+      },
+      {
+        "title": "Горный перевал",
+        "pages": 340,
+        "publicationYear": 1997
+      },
+      {
+        "title": "Последний рейс",
+        "pages": 256,
+        "publicationYear": 2022
+      }
+    ]
+  },
+  {
+    "name": "Елена Соколова",
+    "books": [
+      {
+        "title": "Город у моря",
+        "pages": 190,
+        "publicationYear": 2003
+      },
+      {
+        "title": "За горизонтом",
+        "pages": 320,
+        "publicationYear": 2018
+      },
+      {
+        "title": "Тайна озера",
+        "pages": 165,
+        "publicationYear": 2009
+      },
+      {
+        "title": "Старый парк",
+        "pages": 140,
+        "publicationYear": 2000
+      },
+      {
+        "title": "Дорога на юг",
+        "pages": 312,
+        "publicationYear": 2019
+      }
+    ]
   }
 ]
