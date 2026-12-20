@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Анна Смирнова",
+    "books": [
+      {
+        "title": "Северный ветер",
+        "pages": 120,
+        "publicationYear": 2000
+      },
+      {
+        "title": "Тихая гавань",
+        "pages": 240,
+        "publicationYear": 2012
+      },
+      {
+        "title": "Старый маяк",
+        "pages": 180,
+        "publicationYear": 2005
+      },
+      {
+        "title": "За горизонтом",
+        "pages": 320,
+        "publicationYear": 2018
+      },
+      {
+        "title": "Белая река",
+        "pages": 210,
+        "publicationYear": 1998
+      }
+    ]
+  },
+  {
+    "name": "Иван Петров",
+    "books": [
+      {
+        "title": "Старый маяк",
+        "pages": 180,
+        "publicationYear": 2005
+      },
+      {
+        "title": "Лесные тропы",
+        "pages": 150,
+        "publicationYear": 2011
+      },
+      {
+        "title": "Тихая гавань",
+        "pages": 240,
+        "publicationYear": 2012
+      },
+      {
+        "title": "Остров туманов",
+        "pages": 270,
+        "publicationYear": 2008
+      },
+      {
+        "title": "Путь домой",
+        "pages": 110,
+        "publicationYear": 1999
+      }
+    ]
+  },
+  {
+    "name": "Мария Волкова",
+    "books": [
+      {
+        "title": "Лесные тропы",
+        "pages": 150,
+        "publicationYear": 2011
+      },
+      {
+        "title": "Город у моря",
+        "pages": 190,
+        "publicationYear": 2003
+      },
+      {
+        "title": "Последний поезд",
+        "pages": 300,
+        "publicationYear": 2020
+      },
+      {
+        "title": "Ночной полёт",
+        "pages": 180,
+        "publicationYear": 2017
+      },
+      {
+        "title": "Северный ветер",
+        "pages": 120,
+        "publicationYear": 2000
+      }
+    ]
+  }
+]
