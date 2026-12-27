@@ -1,6 +1,8 @@
 package ru.aston.hometask.decorator;
 
 public class Espresso implements Coffee {
+    private static final int PRICE_RUB = 100;
+
     @Override
     public String description() {
         return "Эспрессо";
@@ -8,6 +10,6 @@ public class Espresso implements Coffee {
 
     @Override
     public int price() {
-        return 100;
+        return PRICE_RUB;
     }
 }
